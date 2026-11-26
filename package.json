@@ -1,5 +1,5 @@
 {
-  "name": "pi-limits",
+  "name": "@gwengal/pi-limits",
   "version": "0.1.0",
   "description": "Provider-agnostic quota and rate-limit bars for the Pi coding agent",
   "keywords": [

@@ -15,7 +15,7 @@ Provider-agnostic quota and rate-limit bars for the [Pi coding agent](https://gi
 ## Install
 
 ```sh
-pi install npm:pi-limits
+pi install npm:@gwengal/pi-limits
 ```
 
 The bars appear in Pi's footer after the first response that carries limit data.
@@ -56,7 +56,7 @@ pi.events.emit("pi-limits:report:v1", {
 
 - The newest report per `source` wins. An empty `windows` list (and no `spend`) clears the source.
 - Invalid reports are ignored and Pi shows one warning per distinct problem.
-- Types are exported: `import type { LimitsReport } from "pi-limits"`.
+- Types are exported: `import type { LimitsReport } from "@gwengal/pi-limits"`.
 - The event name carries the major version. New optional fields may be added; breaking changes get a new name.
 
 ## Development
