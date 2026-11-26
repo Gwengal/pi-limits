@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="150" viewBox="0 0 760 150" font-family="Cascadia Mono, Consolas, Menlo, monospace" font-size="14">
+  <rect width="760" height="150" rx="10" fill="#1e1e2e"/>
+  <text x="20" y="34" fill="#6c7086">Claude (claude-bridge / anthropic)</text>
+  <text x="20" y="58" xml:space="preserve"><tspan fill="#9399b2">5h </tspan><tspan fill="#a6e3a1">━</tspan><tspan fill="#585b70">───────────</tspan><tspan fill="#a6e3a1"> 9%</tspan><tspan fill="#6c7086"> 00:50   │   </tspan><tspan fill="#9399b2">Week </tspan><tspan fill="#f9e2af">━━━━━━━━━━</tspan><tspan fill="#585b70">──</tspan><tspan fill="#f9e2af"> 83%</tspan><tspan fill="#6c7086"> Fr 12:00</tspan></text>
+  <text x="20" y="96" fill="#6c7086">GitHub Copilot (pi-copilot-bridge)</text>
+  <text x="20" y="120" xml:space="preserve"><tspan fill="#9399b2">Premium </tspan><tspan fill="#a6e3a1">━━━━</tspan><tspan fill="#585b70">────────</tspan><tspan fill="#a6e3a1"> 37%</tspan><tspan fill="#6c7086"> 1,122/3,000 req · 0.424 credits</tspan></text>
+</svg>
